@@ -26,7 +26,7 @@ Aurora is home base — and it's Illinois' second-largest city, which surprises 
 
 ## Naperville (H2)
 
-Naperville's property mix is different, and so is the pitch. The corporate campuses and Class A offices along the I-88 corridor compete for tenants and talent — and the break room is part of that competition. A stocked, modern micro-market reads as an amenity investment, not a vending machine an operator dropped off. Naperville's hotels and medical offices fit the same pattern: high expectations, steady daytime traffic, and people who'd rather not leave the building for a decent coffee drink or a real snack.
+Naperville's property mix is different, and so is the pitch. The corporate campuses and Class A offices along the I-88 corridor compete for tenants and talent — and the break room is part of that competition. A stocked, modern micro-market reads as an amenity investment, not a vending machine an operator dropped off. Naperville's hotels and medical offices fit the same pattern: high expectations, steady daytime traffic, and people who'd rather not leave the building for a decent coffee drink or a real snack. [We built a dedicated Naperville page — start there →](/naperville-micro-markets)
 
 ## St. Charles, Geneva & Batavia (H2)
 

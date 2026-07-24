@@ -73,6 +73,7 @@ Note for Home: the SEO Title goes in the *page's* SEO tab. Also check **Settings
 | `full-pages/service-areas.html` | `/service-areas` | — |
 | `full-pages/industries.html` | `/industries` | Pair with `page-injections/industries.html` |
 | `full-pages/how-it-works.html` | `/how-it-works` | Optional `[MACHINE-IMAGE-URL]`; pair with `page-injections/how-it-works.html` |
+| `full-pages/naperville.html` | `/naperville-micro-markets` | Local landing page — can live in Not Linked; pair with `page-injections/naperville.html` |
 
 **Section backgrounds:** the code inside each file draws its own full-width dark sections. If your Squarespace section adds big vertical padding around the block, set that section's height/padding to the minimum so the page reads as one continuous dark surface.
 
