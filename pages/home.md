@@ -3,9 +3,9 @@
 | Field | Value |
 |---|---|
 | **URL slug** | `/` (Squarespace: this is the homepage — no slug change) |
-| **Title tag** | `Vending Machine Company \| Aurora IL \| GrabNGo` — *paste into Page Settings → SEO → SEO Title* |
-| **Meta description** | `GrabNGo installs free, cashless micro-markets — the modern vending machine upgrade — for Aurora and Chicago suburb properties. Fully managed, $0 cost to you.` — *paste into Page Settings → SEO → SEO Description* |
-| **H1** | `Free Smart Vending & Micro-Markets for Aurora and the Chicago Suburbs` (rendered inside the hero Code Block below — do NOT add a second H1 anywhere on this page) |
+| **Title tag** | `Vending Machine Company \| Naperville IL \| GrabNGo` — *paste into Page Settings → SEO → SEO Title* |
+| **Meta description** | `GrabNGo installs free, cashless micro-markets — the modern vending upgrade — for Naperville and Chicago suburb properties. Fully managed, $0 cost to you.` — *paste into Page Settings → SEO → SEO Description* |
+| **H1** | `Free Smart Vending & Micro-Markets — Naperville & the Chicago Suburbs` (rendered inside the hero Code Block — do NOT add a second H1 anywhere on this page) |
 | **Internal links on this page** | /how-it-works, /industries, /service-areas, /about, /faq, /contact |
 
 **Note on the brand rule:** the title tag and H1 deliberately use "vending" to capture search volume. Everything below the hero repositions to "micro-market amenity." Keep it that way.
