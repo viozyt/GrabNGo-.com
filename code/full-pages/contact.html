@@ -1,0 +1,110 @@
+<!-- ============================================================
+  FULL PAGE: CONTACT — one Code Block + the native form
+  ------------------------------------------------------------
+  This page is the ONE page that stays partly native: the form
+  must be a Squarespace Form Block so submissions reach your
+  inbox.
+  HOW TO USE:
+  1. On the Contact page (slug must be /contact), delete existing
+     sections. Add a blank section → Code Block → paste this file.
+  2. BELOW the code block (same section or a new one with a
+     #161616 background), add a native FORM BLOCK with fields:
+       Name (required) · Property name (required) ·
+       Property type — dropdown: Apartment / Condo, Office /
+       Medical, Gym / Fitness, Warehouse / Industrial,
+       School / College, Hotel, Other (required) ·
+       Email (required) · Phone (required) ·
+       Best time to contact — dropdown: Morning, Afternoon,
+       Evening · Anything we should know? (text area)
+     Submit button: "Request My Walkthrough"
+     Post-submit message: "Got it. You'll hear directly from
+     Joshua within one business day."
+     Storage: email to josh@getgrabngo.com
+  3. GATED PACKET (optional but recommended): add a SECOND small
+     Form Block under the packet section of this code block, with
+     Name / Email / Property name, submit text "Send Me the
+     Packet", post-submit REDIRECT to /packet-download — a hidden
+     Not Linked page holding the packet PDF link, with
+     <meta name="robots" content="noindex, nofollow"> in that
+     page's header injection.
+  4. Page Settings → SEO:
+     Title:  Book a Free Site Evaluation | GrabNGo | Aurora IL
+     Desc:   Book a free 15-minute site evaluation for your Aurora
+             or Chicago-suburb property. You'll talk directly to
+             the owner: (630) 864-5679 or josh@getgrabngo.com.
+============================================================= -->
+
+<div class="gng">
+
+  <!-- HEADER -->
+  <section class="gng-sec gng-pagehead">
+    <div class="gng-wrap gng-center">
+      <span class="gng-kicker">Free · 15 minutes · No obligation</span>
+      <h1 class="gng-display">Book a Free 15-Minute <span class="o">Site Evaluation</span></h1>
+      <p class="gng-sub">Tell us about your property and we'll set up a short walkthrough. We look at the space, the foot traffic, and the best spot for a market — then tell you honestly whether it's a fit. You'll be talking to the owner, not a sales rep.</p>
+    </div>
+  </section>
+
+  <!-- WHAT HAPPENS NEXT -->
+  <section class="gng-sec alt">
+    <div class="gng-wrap gng-center">
+      <h2 class="gng-h2">What happens after you reach out</h2>
+      <div class="gng-steps">
+        <div class="gng-step"><span class="gng-step-num">1</span><h3>We talk</h3><p>A quick call to confirm the basics about your building.</p></div>
+        <div class="gng-step"><span class="gng-step-num">2</span><h3>We walk through</h3><p>15 minutes on-site — you show us 2–3 possible spots, we handle the measuring and planning.</p></div>
+        <div class="gng-step"><span class="gng-step-num">3</span><h3>You're live in 2–8 weeks</h3><p>Sign off and we handle everything else: ordering, delivery, install, stocking, and service.</p></div>
+      </div>
+      <p class="gng-p" style="margin-top:2.5rem">We serve Aurora, Naperville, St. Charles, Geneva, Batavia, and the greater Chicago suburbs — <a class="gng-link" href="/service-areas">full service area here</a>. Questions first? <a class="gng-link" href="/faq">The FAQ answers the common ones straight.</a></p>
+    </div>
+  </section>
+
+  <!-- >>> ADD THE NATIVE SQUARESPACE FORM BLOCK RIGHT AFTER THIS
+       CODE BLOCK (see instructions at the top of this file) <<< -->
+
+  <!-- DIRECT CONTACT -->
+  <section class="gng-sec">
+    <div class="gng-wrap narrow gng-center">
+      <h2 class="gng-h2">Prefer to skip the form?</h2>
+      <p class="gng-p">Call or text <a class="gng-link" href="tel:+16308645679">(630) 864-5679</a> · Email <a class="gng-link" href="mailto:josh@getgrabngo.com">josh@getgrabngo.com</a></p>
+      <p class="gng-p">Either way, you reach Joshua Haynes — the owner — not a queue.</p>
+    </div>
+  </section>
+
+  <!-- PACKET -->
+  <section class="gng-sec alt">
+    <div class="gng-wrap narrow gng-center">
+      <h2 class="gng-h2">Want the full details first? Get the Property Partner Packet</h2>
+      <p class="gng-p">Everything in writing: how the market works, what it costs (nothing), the machine specs, the service commitments, and a plain-English guide to the agreement.</p>
+      <!-- Add the small packet Form Block below this code block,
+           per the instructions at the top of this file -->
+    </div>
+  </section>
+
+</div>
+
+<style>
+/* ==== GrabNGo page styles (self-contained) ==== */
+.gng, .gng * { box-sizing: border-box; }
+.gng { font-family: 'Montserrat', -apple-system, Arial, sans-serif; color: #fff; line-height: 1.7; }
+.gng-sec { width: 100vw; margin-left: calc(50% - 50vw); padding: 5rem 1.5rem; background: #0e0e0e; }
+.gng-sec.alt { background: #161616; }
+.gng-sec.gng-pagehead { padding: 6.5rem 1.5rem 4.5rem; }
+.gng-wrap { max-width: 1060px; margin: 0 auto; }
+.gng-wrap.narrow { max-width: 740px; }
+.gng-center { text-align: center; }
+.gng-kicker { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: #fff; border: 1px solid rgba(255,255,255,.45); border-radius: 999px; padding: .9em 1.8em; margin: 0 0 1.8rem; line-height: 1.7; }
+.gng-display { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; line-height: 1.15; margin: 0 0 1.2rem; }
+.gng-display .o { color: #FF7A1A; }
+.gng-h2 { font-size: clamp(1.5rem, 3.5vw, 2.2rem); font-weight: 800; line-height: 1.25; margin: 0 0 1.2rem; color: #fff; }
+.gng-sub { font-size: clamp(1rem, 2vw, 1.15rem); color: rgba(255,255,255,.85); max-width: 640px; margin: 0 auto; }
+.gng-p { font-size: 1rem; color: rgba(255,255,255,.75); margin: 0 0 1.2rem; }
+.gng-p:last-child { margin-bottom: 0; }
+.gng-link { color: #FF7A1A; font-weight: 600; text-decoration: none; }
+.gng-link:hover { text-decoration: underline; }
+.gng-steps { display: grid; grid-template-columns: 1fr; gap: 2.2rem; margin-top: 2.5rem; }
+@media (min-width:700px) { .gng-steps { grid-template-columns: repeat(3,1fr); } }
+.gng-step-num { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 999px; background: #FF7A1A; color: #fff; font-weight: 800; font-size: 1.3rem; margin-bottom: 1rem; }
+.gng-step h3 { font-size: 1.1rem; font-weight: 700; color: #fff; margin: 0 0 .6rem; }
+.gng-step p { font-size: .95rem; color: rgba(255,255,255,.75); margin: 0; }
+@media (max-width:500px) { .gng-kicker { font-size: 10px; letter-spacing: .16em; } }
+</style>

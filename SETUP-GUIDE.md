@@ -55,39 +55,30 @@ Do Home, About, and Contact now. You'll do the same for each new page as you cre
 
 Note for Home: the SEO Title goes in the *page's* SEO tab. Also check **Settings → SEO** (site-wide) — if a "Site Title Format" appends "— GrabNGo" automatically, that's fine as long as the final title stays under ~60 characters; our titles already include the brand, so set the format to just `%p` (page title only) if the option exists.
 
-## Step 5 — Upgrade existing pages, add the new ones (the big one)
+## Step 5 — Build every page: one Code Block per page (the big one)
 
-**This is additive — do NOT rebuild pages that already work.** Keep your existing sections, imagery, and layout. Upgrade the weak template sections by dropping in ready-made Code Blocks from `code/blocks/` (each is fully self-contained — its own styling is inside it, matched to your current look: Montserrat, orange, dark sections). Every block file says at the top where it goes and how to flip it to a light background.
+**Full rebuild, one paste per page.** Every page of the site lives in `code/full-pages/` as a single, complete, self-contained HTML file — dark style, Montserrat, orange, matching the hero look. Styling is inside each file; nothing else is needed for it to render.
 
-**The blocks:**
+**For each page:**
+1. Existing page (Home, About, Contact): delete its current sections. New page (FAQ, Service Areas, Industries, How It Works): Pages → **+** → Blank Page, set the URL Slug per the file.
+2. Add Section → Blank → Add Block → **Code** → paste the entire file.
+3. Follow the instructions in the comment at the top of the file — each one lists its exact SEO Title/Description to paste, any `[IMAGE-URL]` placeholders to fill (or delete), and which per-page injection to add.
 
-| Block file | Use it for |
-|---|---|
-| `kicker-h1.html` | Home hero: replaces the small chip with an identical-looking chip that is the keyword H1 (the SEO fix) |
-| `stats.html` | Stats band — big orange numbers |
-| `compare.html` | Traditional Vending vs. GrabNGo (replaces checkmark/✕ tables) |
-| `steps.html` | Tap / Grab / Close — 3 numbered steps |
-| `industries-cards.html` | Who we serve — card grid |
-| `checklist.html` | "Everything handled" list with orange checks |
-| `certs.html` | One-line certifications strip |
-| `cta.html` | Closing CTA band with the orange pill button |
+| File | Page | Notes |
+|---|---|---|
+| `full-pages/home.html` | `/` | Replace `[HERO-IMAGE-URL]`; the chip above the headline is the keyword H1 |
+| `full-pages/about.html` | `/about` | Optional `[PHOTO-URL]` of Joshua |
+| `full-pages/contact.html` | `/contact` | **Add the native Form Block after the code block** — field list is in the file's header comment |
+| `full-pages/faq.html` | `/faq` | Accordions built in, no JS; pair with `page-injections/faq.html` |
+| `full-pages/service-areas.html` | `/service-areas` | — |
+| `full-pages/industries.html` | `/industries` | Pair with `page-injections/industries.html` |
+| `full-pages/how-it-works.html` | `/how-it-works` | Optional `[MACHINE-IMAGE-URL]`; pair with `page-injections/how-it-works.html` |
 
-**To place a block:** edit the section → Add Block → **Code** → paste the file's contents.
+**Section backgrounds:** the code inside each file draws its own full-width dark sections. If your Squarespace section adds big vertical padding around the block, set that section's height/padding to the minimum so the page reads as one continuous dark surface.
 
-**On Home (existing page — keep its design):**
-1. Hero: swap the chip for `kicker-h1.html`; set "Convenient. Cashless. Always Stocked." to Heading 2 so the page has exactly one H1. Everything else in the hero stays.
-2. Replace template stat blocks with `stats.html`.
-3. Replace the checkmark comparison with `compare.html`.
-4. Upgrade/add remaining sections per `pages/home.md` — copy is there, blocks are mapped at the end of its Section 7.
+**Orange:** every file uses `#FF7A1A`. If your exact brand orange differs, find-replace it in each file before pasting.
 
-**On About and Contact (existing pages):** keep the layout, update the copy from `pages/about.md` / `pages/contact.md`, fix the SEO fields (Step 4), and configure the Contact form fields per the file.
-
-**New pages** (FAQ, Service Areas, Industries, How It Works): Pages → **+** → Blank Page → ⚙️ gear → General → URL Slug from the file → SEO tab → title/meta → build from the page file using native text blocks, plus any `code/blocks/` block where it fits (cards on Industries, steps + certs on How It Works, `cta.html` at the bottom of every page).
-
-**Rules that apply to every page:**
-- Exactly **one H1** per page; everything else H2/H3 as marked in the files.
-- Every image gets the **alt text** from the file; Micromart photos get the attribution caption.
-- Internal links as written in the files (each page links to at least two others).
+(`code/blocks/` still exists — same components as standalone pieces — if you ever want to drop one section into a page without the full-page approach.)
 
 **Contact specifics** (from `pages/contact.md`):
 - Keep the native Form Block; set the fields exactly as the table specifies.
