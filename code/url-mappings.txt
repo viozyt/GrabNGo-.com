@@ -1,0 +1,9 @@
+# ============================================================
+# 301 redirects for the old default Squarespace slugs
+# PASTE INTO: Settings → Developer Tools → URL Mappings
+# (Do this AFTER changing the page slugs to /about and /contact
+# in each page's Page Settings → General → URL Slug.)
+# ============================================================
+
+/about-2 -> /about 301
+/contact-1 -> /contact 301

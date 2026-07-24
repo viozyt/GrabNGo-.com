@@ -1,0 +1,37 @@
+<!-- ============================================================
+  Industries page — schema + social description
+  PASTE INTO: the /industries page → Page Settings → Advanced →
+  Page Header Code Injection
+============================================================= -->
+
+<meta property="og:description" content="Free micro-markets tailored to apartments, offices, gyms, warehouses, and schools across Chicagoland. Each product mix is built for the people in your building.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://getgrabngo.com/industries#service",
+  "serviceType": "Micro-market and smart vending installation and management",
+  "name": "GrabNGo Managed Micro-Market Amenity",
+  "description": "Fully managed, self-checkout micro-markets installed, stocked, serviced, and insured by GrabNGo at no cost to the host property, with product mixes tailored to apartments, hotels, offices, medical buildings, gyms, warehouses, and schools.",
+  "provider": {"@id": "https://getgrabngo.com/#business"},
+  "areaServed": "Aurora, IL, the Fox Valley corridor, and the greater Chicago suburbs",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "description": "Free to the host property — no purchase, lease, install fee, or monthly charge. GrabNGo earns its margin on product sales."
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Micro-markets by property type",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Apartment and hotel micro-markets", "description": "24/7 lobby and amenity-space markets with a wide drink selection and late-night snacks."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Office and medical building micro-markets", "description": "Break-room markets with coffee drinks, snacks, and healthier meal options — food service without hiring staff."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gym and fitness facility micro-markets", "description": "Protein drinks, water, sports drinks, and protein bars for members before and after training."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Warehouse and industrial site micro-markets", "description": "24/7 cashless markets stocked with energy drinks and filling food for second- and third-shift workforces."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "School and college micro-markets", "description": "Cashless, monitored markets for staff lounges, supervised commons, and campus study spaces."}}
+    ]
+  }
+}
+</script>

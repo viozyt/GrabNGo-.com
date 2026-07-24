@@ -1,0 +1,75 @@
+<!-- ============================================================
+  GrabNGo — site-wide header code
+  PASTE INTO: Settings → Advanced → Code Injection → HEADER
+  ------------------------------------------------------------
+  Contains: fonts, Twitter card fix, LocalBusiness schema.
+  FILL IN before pasting: the logo image URL marked [LOGO-URL]
+  (upload the logo in Squarespace, copy its asset URL).
+============================================================= -->
+
+<!-- Fonts: Fraunces (display) + Inter (body) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Defect fix #6: force large-image social cards site-wide.
+     og:description is set per page via Page Header Code Injection;
+     og:image comes from each page's Social Image setting
+     (Page Settings → Social Image — set one on every page). -->
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Defect fix #5: LocalBusiness schema, site-wide.
+     NAP here must exactly match the footer and the Google
+     Business Profile. No street address is published — locality
+     only, matching a service-area business profile. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://getgrabngo.com/#business",
+  "name": "GrabNGo",
+  "legalName": "GrabNGo Markets LLC",
+  "description": "GrabNGo installs, stocks, and services free self-checkout micro-markets — a modern alternative to vending machines — for apartments, offices, gyms, warehouses, and schools in Aurora, IL and the Chicago suburbs.",
+  "url": "https://getgrabngo.com",
+  "telephone": "+1-630-864-5679",
+  "email": "josh@getgrabngo.com",
+  "image": "[LOGO-URL]",
+  "logo": "[LOGO-URL]",
+  "priceRange": "Free to host properties",
+  "founder": {
+    "@type": "Person",
+    "name": "Joshua Haynes",
+    "jobTitle": "Owner / Operator"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Aurora",
+    "addressRegion": "IL",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {"@type": "City", "name": "Aurora, IL"},
+    {"@type": "City", "name": "Naperville, IL"},
+    {"@type": "City", "name": "St. Charles, IL"},
+    {"@type": "City", "name": "Geneva, IL"},
+    {"@type": "City", "name": "Batavia, IL"},
+    {"@type": "City", "name": "North Aurora, IL"},
+    {"@type": "City", "name": "Montgomery, IL"},
+    {"@type": "City", "name": "Oswego, IL"},
+    {"@type": "City", "name": "Yorkville, IL"},
+    {"@type": "City", "name": "Plano, IL"},
+    {"@type": "City", "name": "Sugar Grove, IL"},
+    {"@type": "City", "name": "Elgin, IL"},
+    {"@type": "City", "name": "Wheaton, IL"},
+    {"@type": "City", "name": "Glen Ellyn, IL"},
+    {"@type": "City", "name": "Downers Grove, IL"},
+    {"@type": "City", "name": "Lisle, IL"},
+    {"@type": "City", "name": "Warrenville, IL"},
+    {"@type": "City", "name": "Bolingbrook, IL"},
+    {"@type": "City", "name": "Romeoville, IL"},
+    {"@type": "City", "name": "Plainfield, IL"},
+    {"@type": "City", "name": "Joliet, IL"}
+  ],
+  "knowsAbout": ["micro-markets", "smart vending", "unattended retail", "property amenities"]
+}
+</script>

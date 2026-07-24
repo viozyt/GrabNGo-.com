@@ -1,0 +1,39 @@
+<!-- ============================================================
+  REUSABLE Article schema template for every future blog post
+  PASTE INTO: each new post → Settings → Advanced →
+  Page Header Code Injection
+  ------------------------------------------------------------
+  FILL IN every [BRACKETED] value. Keep the og:description
+  identical to the post's SEO Description.
+============================================================= -->
+
+<meta property="og:description" content="[POST META DESCRIPTION — same 150–160 chars as the SEO Description]">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://getgrabngo.com/resources/[POST-SLUG]"
+  },
+  "headline": "[POST TITLE — the H1, under 110 characters]",
+  "description": "[POST META DESCRIPTION]",
+  "image": "[FEATURED-IMAGE-URL]",
+  "author": {
+    "@type": "Person",
+    "name": "Joshua Haynes",
+    "jobTitle": "Owner / Operator, GrabNGo"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "GrabNGo",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "[LOGO-URL]"
+    }
+  },
+  "datePublished": "[YYYY-MM-DD]",
+  "dateModified": "[YYYY-MM-DD]"
+}
+</script>
