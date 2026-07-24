@@ -38,7 +38,7 @@ Run these in a browser after everything is pasted and published. They cover the 
 
 ## 7. Schema
 
-- [ ] Run https://search.google.com/test/rich-results on: the homepage (LocalBusiness), `/faq` (FAQPage), `/industries` and `/how-it-works` (Service), and the blog post (Article).
+- [ ] Run https://search.google.com/test/rich-results on: the homepage (LocalBusiness), `/faq` (FAQPage), `/industries`, `/how-it-works`, and `/naperville-micro-markets` (Service), and the blog post (Article).
 - [ ] Confirm the `[LOGO-URL]`, `[FEATURED-IMAGE-URL]`, and `[PUBLISH-DATE]` placeholders were replaced — search the page source for `[` to catch stragglers.
 
 ## 8. Social cards
@@ -49,7 +49,7 @@ Run these in a browser after everything is pasted and published. They cover the 
 
 ## 9. Sitemap and canonicals
 
-- [ ] `getgrabngo.com/sitemap.xml` loads and lists all 8 pages + the blog post (Squarespace auto-generates this).
+- [ ] `getgrabngo.com/sitemap.xml` loads and lists all 9 pages + the blog post (Squarespace auto-generates this; includes `/naperville-micro-markets` even though it's in Not Linked).
 - [ ] Submit the sitemap in Google Search Console; also confirm GSC ownership is set up.
 - [ ] View source on 2–3 pages: `<link rel="canonical">` points at the page's own clean URL (Squarespace sets this automatically; just confirm the new slugs, not `/about-2`).
 
