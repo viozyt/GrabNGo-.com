@@ -1,0 +1,40 @@
+<!-- ============================================================
+  BLOCK: Keyword H1 styled as your existing hero chip
+  ------------------------------------------------------------
+  WHERE: Home page hero. Your current chip ("MODERN MICRO-MARKET
+  SOLUTIONS") gets REPLACED by this — it looks identical but is
+  the page's H1, which fixes the keyword-free-H1 SEO defect
+  without touching your hero design.
+  HOW: delete the current chip element, Add Block → Code, paste
+  this. IMPORTANT: the big "Convenient. Cashless. Always Stocked."
+  headline must NOT be set to Heading 1 — set it to Heading 2 in
+  its text block so the page has exactly one H1 (this one).
+  On a LIGHT background: change class="gng-kicker" to
+  class="gng-kicker light".
+============================================================= -->
+
+<div class="gng-kicker-wrap">
+  <h1 class="gng-kicker">Free Smart Vending &amp; Micro-Markets — Aurora &amp; the Chicago Suburbs</h1>
+</div>
+
+<style>
+.gng-kicker-wrap { text-align: center; }
+.gng-kicker {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  line-height: 1.7;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 999px;
+  padding: 0.9em 1.8em;
+  margin: 0;
+}
+.gng-kicker.light { color: #161616; border-color: rgba(0,0,0,0.3); }
+@media (max-width: 500px) {
+  .gng-kicker { font-size: 10px; letter-spacing: 0.16em; }
+}
+</style>

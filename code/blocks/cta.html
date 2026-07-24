@@ -1,0 +1,54 @@
+<!-- ============================================================
+  BLOCK: Closing CTA band — headline + orange pill button
+  ------------------------------------------------------------
+  WHERE: bottom of any page. The button matches your existing
+  hero CTA. Dark section by default.
+  On a LIGHT background: change class="gng-cta" to
+  class="gng-cta light".
+  Reword the heading per page if you like — keep the button
+  pointing at /contact.
+============================================================= -->
+
+<div class="gng-cta">
+  <h2>The hardest part is a 15-minute walkthrough</h2>
+  <p>We visit your property, look at the space, and confirm it's a fit. No pressure, no obligation, and nothing for your team to manage afterward.</p>
+  <a class="gng-cta-btn" href="/contact">Book a Free Site Evaluation</a>
+</div>
+
+<style>
+.gng-cta {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+}
+.gng-cta h2 {
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-weight: 800;
+  color: #fff;
+  margin: 0 0 1rem;
+}
+.gng-cta p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.78);
+  margin: 0 0 2rem;
+}
+.gng-cta-btn {
+  display: inline-block;
+  background: #FF7A1A;
+  color: #fff;
+  border-radius: 999px;
+  padding: 1.1em 2.6em;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.gng-cta-btn:hover { opacity: 0.9; transform: translateY(-1px); color: #fff; }
+.gng-cta.light h2 { color: #161616; }
+.gng-cta.light p { color: #555; }
+@media (max-width: 500px) { .gng-cta-btn { display: block; } }
+</style>

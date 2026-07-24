@@ -36,11 +36,11 @@ This one paste fixes the fonts, the tiny-thumbnail Twitter card, and adds the Lo
 
 ## Step 3 — Custom CSS (5 min)
 
-1. Go to **Design → Custom CSS** (newer UI: Website → hover the site preview → Design → Custom CSS).
-2. Paste the entire contents of `code/custom-css.css` → Save.
-3. Optional but recommended: open your logo in any image tool, sample the orange and pink hex values, and replace `--gng-grad-a` (orange) and `--gng-grad-b` (pink) at the top of the CSS if they differ from `#ff7a29` / `#ff3d77`.
+**Design direction: the site's existing look stays.** The CSS only enforces Montserrat everywhere and your orange pill buttons — it does not restyle the site.
 
-Nothing will look different yet — the classes activate as you add the Code Blocks in Step 5.
+1. Go to **Design → Custom CSS** (newer UI: Website → hover the site preview → Design → Custom CSS). If old CSS from a previous attempt is in there, clear it first.
+2. Paste the entire contents of `code/custom-css.css` → Save.
+3. If your exact brand orange isn't `#FF7A1A`, sample the real hex from your hero button and find-replace `#FF7A1A` in the CSS (and in any `code/blocks/` file you use).
 
 ## Step 4 — SEO titles and descriptions, every page (15 min)
 
@@ -55,25 +55,39 @@ Do Home, About, and Contact now. You'll do the same for each new page as you cre
 
 Note for Home: the SEO Title goes in the *page's* SEO tab. Also check **Settings → SEO** (site-wide) — if a "Site Title Format" appends "— GrabNGo" automatically, that's fine as long as the final title stays under ~60 characters; our titles already include the brand, so set the format to just `%p` (page title only) if the option exists.
 
-## Step 5 — Rebuild the pages (the big one)
+## Step 5 — Upgrade existing pages, add the new ones (the big one)
 
-Work one file at a time from `/pages`. Each file maps every section to either a **native block** (Text, Heading, Image, Form, Button — use the normal editor) or a **Code Block** (Add Block → Code → paste the HTML snippet from the file).
+**This is additive — do NOT rebuild pages that already work.** Keep your existing sections, imagery, and layout. Upgrade the weak template sections by dropping in ready-made Code Blocks from `code/blocks/` (each is fully self-contained — its own styling is inside it, matched to your current look: Montserrat, orange, dark sections). Every block file says at the top where it goes and how to flip it to a light background.
 
-**Order:** Home → About → Contact → then create the four new pages.
+**The blocks:**
 
-**Creating a new page:** Pages → **+** → Blank Page → name it → ⚙️ gear → General → set the URL Slug from the file (e.g. `faq`) → SEO tab → paste title/meta.
+| Block file | Use it for |
+|---|---|
+| `kicker-h1.html` | Home hero: replaces the small chip with an identical-looking chip that is the keyword H1 (the SEO fix) |
+| `stats.html` | Stats band — big orange numbers |
+| `compare.html` | Traditional Vending vs. GrabNGo (replaces checkmark/✕ tables) |
+| `steps.html` | Tap / Grab / Close — 3 numbered steps |
+| `industries-cards.html` | Who we serve — card grid |
+| `checklist.html` | "Everything handled" list with orange checks |
+| `certs.html` | One-line certifications strip |
+| `cta.html` | Closing CTA band with the orange pill button |
+
+**To place a block:** edit the section → Add Block → **Code** → paste the file's contents.
+
+**On Home (existing page — keep its design):**
+1. Hero: swap the chip for `kicker-h1.html`; set "Convenient. Cashless. Always Stocked." to Heading 2 so the page has exactly one H1. Everything else in the hero stays.
+2. Replace template stat blocks with `stats.html`.
+3. Replace the checkmark comparison with `compare.html`.
+4. Upgrade/add remaining sections per `pages/home.md` — copy is there, blocks are mapped at the end of its Section 7.
+
+**On About and Contact (existing pages):** keep the layout, update the copy from `pages/about.md` / `pages/contact.md`, fix the SEO fields (Step 4), and configure the Contact form fields per the file.
+
+**New pages** (FAQ, Service Areas, Industries, How It Works): Pages → **+** → Blank Page → ⚙️ gear → General → URL Slug from the file → SEO tab → title/meta → build from the page file using native text blocks, plus any `code/blocks/` block where it fits (cards on Industries, steps + certs on How It Works, `cta.html` at the bottom of every page).
 
 **Rules that apply to every page:**
-- Exactly **one H1**. On Home it lives inside the hero Code Block — make sure no other heading on the page is set to Heading 1. On other pages, the first heading block is H1, everything else H2/H3 as marked.
-- Every image: click the image → set the **alt text** given in the file. Micromart photos also get the attribution caption from the file.
-- Buttons link where the file says (mostly `/contact`).
-- Internal links: type them as written (e.g. link "the FAQ answers them straight" to `/faq`).
-
-**Home specifics** (from `pages/home.md`):
-- Delete the current hero heading; add a Code Block with the `gng-hero` HTML.
-- Replace the stat blocks with the `gng-stats` Code Block.
-- Delete the checkmark/✕ table; add the `gng-compare` Code Block.
-- Also delete the broken footer image while you're in the editor (see Step 8).
+- Exactly **one H1** per page; everything else H2/H3 as marked in the files.
+- Every image gets the **alt text** from the file; Micromart photos get the attribution caption.
+- Internal links as written in the files (each page links to at least two others).
 
 **Contact specifics** (from `pages/contact.md`):
 - Keep the native Form Block; set the fields exactly as the table specifies.

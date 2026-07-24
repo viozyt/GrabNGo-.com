@@ -1,0 +1,43 @@
+<!-- ============================================================
+  BLOCK: Certifications strip
+  ------------------------------------------------------------
+  WHERE: Home page technology section and /how-it-works. A quiet
+  one-line trust signal. Dark section by default.
+  On a LIGHT background: change class="gng-certs" to
+  class="gng-certs light".
+============================================================= -->
+
+<div class="gng-certs">
+  <span>NSF/ANSI 7 Certified</span>
+  <span>NAMA Listed</span>
+  <span>ETL Intertek Verified</span>
+  <span>Fully Insured</span>
+</div>
+
+<style>
+.gng-certs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem 0;
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+}
+.gng-certs span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.65);
+  padding: 0 1.4rem;
+}
+.gng-certs span + span { border-left: 1px solid rgba(255,255,255,0.25); }
+.gng-certs.light span { color: rgba(0,0,0,0.55); }
+.gng-certs.light span + span { border-color: rgba(0,0,0,0.2); }
+@media (max-width: 600px) {
+  .gng-certs { flex-direction: column; gap: 0.8rem; }
+  .gng-certs span + span { border-left: none; }
+}
+</style>

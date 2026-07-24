@@ -12,19 +12,14 @@
 
 ---
 
-## Section 1 — Hero
+## Section 1 — Hero (KEEP your existing hero design)
 
-**Build note:** delete the current hero heading. Drop in a **Code Block** with the HTML below (styled by `code/custom-css.css`). This keeps "Convenient. Cashless. Always Stocked." as the big visual line while the true H1 carries keywords.
+**Build note:** the hero stays exactly as it is — background video/photo, "Convenient. Cashless. Always Stocked." headline, orange button. Only two changes:
 
-```html
-<!-- Drop as a Code Block in the hero section of the Home page -->
-<div class="gng-hero">
-  <p class="gng-display">Convenient. Cashless. Always&nbsp;Stocked.</p>
-  <h1>Free Smart Vending &amp; Micro-Markets for Aurora and the Chicago&nbsp;Suburbs</h1>
-  <p class="gng-sub">GrabNGo installs, stocks, and services a premium self-checkout market inside your building. It costs your property nothing — no lease, no fees, no staff time. We handle everything.</p>
-  <a class="gng-btn" href="/contact">Book a Free Site Evaluation</a>
-</div>
-```
+1. Replace the small chip ("MODERN MICRO-MARKET SOLUTIONS") with the Code Block in `code/blocks/kicker-h1.html` — it looks identical to the current chip but is the page's keyword-bearing H1.
+2. Make sure the big "Convenient. Cashless. Always Stocked." headline is set to **Heading 2** (not Heading 1) in its text block, so the page has exactly one H1.
+
+The hero sub-paragraph and button can stay as-is, or use the sharper version: *"GrabNGo installs, stocks, and services a premium self-checkout market inside your building. It costs your property nothing — no lease, no fees, no staff time. We handle everything."*
 
 **Hero image:** the strongest photo you have of a stocked Smart Store in a real setting.
 - **Alt text:** `GrabNGo smart micro-market cooler stocked with drinks and snacks in an apartment lobby near Aurora IL`
@@ -44,19 +39,7 @@ We're not a vending company. GrabNGo is a fully managed micro-market amenity: we
 
 ## Section 3 — Stats band
 
-**Build note:** replace the template stat blocks with this **Code Block**:
-
-```html
-<!-- Drop as a Code Block in the stats section of the Home page -->
-<div class="gng-stats">
-  <div class="gng-stat"><span class="gng-stat-num">$0</span><span class="gng-stat-label">Cost to your property</span></div>
-  <div class="gng-stat"><span class="gng-stat-num">99.9%</span><span class="gng-stat-label">Uptime</span></div>
-  <div class="gng-stat"><span class="gng-stat-num">99.9%</span><span class="gng-stat-label">Transaction payout accuracy</span></div>
-  <div class="gng-stat"><span class="gng-stat-num">99.5%</span><span class="gng-stat-label">Product recognition accuracy</span></div>
-  <div class="gng-stat"><span class="gng-stat-num">24/7</span><span class="gng-stat-label">Support, every day of the year</span></div>
-  <div class="gng-stat"><span class="gng-stat-num">2–8</span><span class="gng-stat-label">Weeks from signature to live</span></div>
-</div>
-```
+**Build note:** replace the template stat blocks with the **Code Block** in `code/blocks/stats.html` (self-contained, matches your current style — orange numbers, Montserrat).
 
 ---
 
@@ -107,21 +90,16 @@ A GrabNGo market in a gym looks nothing like one in a leasing office — because
 
 ## Section 7 — Traditional vending vs. GrabNGo
 
-**Build note:** delete the checkmark/✕ comparison table. Drop in this **Code Block** (typographic treatment, styled by the Custom CSS):
-
-```html
-<!-- Drop as a Code Block in the comparison section of the Home page -->
-<div class="gng-compare">
-  <h2>Traditional vending vs. GrabNGo</h2>
-  <div class="gng-compare-row"><span class="gng-old">Coils jam, products get stuck, customers lose money</span><span class="gng-new">No coils — tap, grab, go, with 99.9% transaction payout</span></div>
-  <div class="gng-compare-row"><span class="gng-old">The same old snacks</span><span class="gng-new">A mix built around your people</span></div>
-  <div class="gng-compare-row"><span class="gng-old">Sits empty or broken until someone complains</span><span class="gng-new">Monitored 24/7, restocked proactively</span></div>
-  <div class="gng-compare-row"><span class="gng-old">Complaints land on your front desk</span><span class="gng-new">We handle complaints, service, refunds — all of it</span></div>
-  <div class="gng-compare-row"><span class="gng-old">Looks like a vending machine</span><span class="gng-new">Looks and feels like a premium amenity</span></div>
-</div>
-```
+**Build note:** delete the checkmark/✕ comparison table. Drop in the **Code Block** in `code/blocks/compare.html` (self-contained, styled to your current look).
 
 Follow with one native text line: *The difference isn't just the machine. It's the service behind it.*
+
+**Other ready-made blocks for this page** (all in `code/blocks/`, all self-contained):
+- Section 4 (what we provide) → `checklist.html`
+- Section 5 (how it works) → `steps.html`
+- Section 6 (who we serve) → `industries-cards.html`
+- Section 8 (technology) → add `certs.html` under the text
+- Section 11 (final CTA) → `cta.html`
 
 ---
 

@@ -1,0 +1,47 @@
+<!-- ============================================================
+  BLOCK: "Everything handled" checklist — orange checks
+  ------------------------------------------------------------
+  WHERE: Home page "what we provide" section. Also reusable on
+  /how-it-works or /industries. Dark section by default.
+  On a LIGHT background: change class="gng-checks" to
+  class="gng-checks light".
+============================================================= -->
+
+<ul class="gng-checks">
+  <li>Machine delivery and installation</li>
+  <li>Product stocking and selection, tailored to your building</li>
+  <li>Remote inventory monitoring — we know what's low before your people do</li>
+  <li>Restocking and service visits, including cleaning every time</li>
+  <li>All maintenance and repairs, at our expense</li>
+  <li>Insurance, refunds, and every customer support issue</li>
+</ul>
+
+<style>
+.gng-checks {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem 2.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  font-family: 'Montserrat', sans-serif;
+}
+@media (min-width: 700px) { .gng-checks { grid-template-columns: 1fr 1fr; } }
+.gng-checks li {
+  position: relative;
+  padding-left: 2rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.85);
+}
+.gng-checks li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #FF7A1A;
+  font-weight: 800;
+}
+.gng-checks.light li { color: #333; }
+</style>

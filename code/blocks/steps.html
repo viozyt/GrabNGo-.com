@@ -1,0 +1,66 @@
+<!-- ============================================================
+  BLOCK: How it works — 3 numbered steps
+  ------------------------------------------------------------
+  WHERE: Home page "how it works" section, and reusable on
+  /how-it-works. Dark section by default.
+  On a LIGHT background: change class="gng-steps" to
+  class="gng-steps light".
+============================================================= -->
+
+<div class="gng-steps">
+  <div class="gng-step">
+    <span class="gng-step-num">1</span>
+    <h3>Tap a card or phone</h3>
+    <p>The door unlocks. No app, no account setup — first-time users enter a phone number once for text receipts.</p>
+  </div>
+  <div class="gng-step">
+    <span class="gng-step-num">2</span>
+    <h3>Grab what you want</h3>
+    <p>No buttons, no coils, no scanning. Put something back before the door closes? Never charged for it.</p>
+  </div>
+  <div class="gng-step">
+    <span class="gng-step-num">3</span>
+    <h3>Close the door</h3>
+    <p>That's the entire transaction. The receipt lands by text within seconds.</p>
+  </div>
+</div>
+
+<style>
+.gng-steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+}
+@media (min-width: 700px) { .gng-steps { grid-template-columns: repeat(3, 1fr); } }
+.gng-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 999px;
+  background: #FF7A1A;
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+.gng-step h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.6rem;
+}
+.gng-step p {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: rgba(255,255,255,0.75);
+  margin: 0;
+}
+.gng-steps.light .gng-step h3 { color: #161616; }
+.gng-steps.light .gng-step p { color: #555; }
+</style>

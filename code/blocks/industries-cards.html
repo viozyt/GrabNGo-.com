@@ -1,0 +1,74 @@
+<!-- ============================================================
+  BLOCK: Who we serve — 5 property-type cards + link card
+  ------------------------------------------------------------
+  WHERE: Home page "who we serve" section. Also reusable as an
+  intro grid on /industries. Dark section by default.
+  On a LIGHT background: change class="gng-cards" to
+  class="gng-cards light".
+============================================================= -->
+
+<div class="gng-cards">
+  <div class="gng-card">
+    <h3>Apartments &amp; Hotels</h3>
+    <p>Late-night snacks, a wide drink selection, and an amenity residents actually use — with zero work orders for your team.</p>
+  </div>
+  <div class="gng-card">
+    <h3>Offices &amp; Medical</h3>
+    <p>Coffee drinks, healthier options, and real food service without hiring a single employee.</p>
+  </div>
+  <div class="gng-card">
+    <h3>Gyms &amp; Fitness</h3>
+    <p>Protein, hydration, and the pre-workout someone forgot at home — sold before they leave your building.</p>
+  </div>
+  <div class="gng-card">
+    <h3>Warehouses &amp; Industrial</h3>
+    <p>Energy drinks and filling food for second and third shifts, when everything nearby is closed.</p>
+  </div>
+  <div class="gng-card">
+    <h3>Schools &amp; Colleges</h3>
+    <p>Cashless, monitored, and stocked for staff lounges, supervised commons, and campus study spaces.</p>
+  </div>
+  <a class="gng-card gng-card-link" href="/industries">
+    <h3>See your property type →</h3>
+    <p>What we stock and why, for each kind of building.</p>
+  </a>
+</div>
+
+<style>
+.gng-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.2rem;
+  max-width: 1080px;
+  margin: 0 auto;
+  font-family: 'Montserrat', sans-serif;
+}
+@media (min-width: 600px) { .gng-cards { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 900px) { .gng-cards { grid-template-columns: repeat(3, 1fr); } }
+.gng-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 14px;
+  padding: 1.6rem 1.5rem;
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.gng-card:hover { border-color: #FF7A1A; transform: translateY(-2px); }
+.gng-card h3 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 0.5rem;
+}
+.gng-card p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: rgba(255,255,255,0.72);
+  margin: 0;
+}
+.gng-card-link h3 { color: #FF7A1A; }
+.gng-cards.light .gng-card { background: #f7f7f7; border-color: rgba(0,0,0,0.08); }
+.gng-cards.light .gng-card h3 { color: #161616; }
+.gng-cards.light .gng-card p { color: #555; }
+.gng-cards.light .gng-card-link h3 { color: #FF7A1A; }
+</style>

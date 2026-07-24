@@ -1,0 +1,48 @@
+<!-- ============================================================
+  BLOCK: Stats band — big orange numbers, Montserrat
+  ------------------------------------------------------------
+  WHERE: Home page, stats section (replaces the template stat
+  blocks). Works on a dark section by default.
+  On a LIGHT background: change class="gng-stats" to
+  class="gng-stats light".
+============================================================= -->
+
+<div class="gng-stats">
+  <div class="gng-stat"><span class="gng-stat-num">$0</span><span class="gng-stat-label">Cost to your property</span></div>
+  <div class="gng-stat"><span class="gng-stat-num">99.9%</span><span class="gng-stat-label">Uptime</span></div>
+  <div class="gng-stat"><span class="gng-stat-num">99.9%</span><span class="gng-stat-label">Transaction accuracy</span></div>
+  <div class="gng-stat"><span class="gng-stat-num">99.5%</span><span class="gng-stat-label">Product recognition</span></div>
+  <div class="gng-stat"><span class="gng-stat-num">24/7</span><span class="gng-stat-label">Support, year-round</span></div>
+  <div class="gng-stat"><span class="gng-stat-num">2–8</span><span class="gng-stat-label">Weeks to install</span></div>
+</div>
+
+<style>
+.gng-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.4rem 1.2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem 0;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+}
+@media (min-width: 700px) { .gng-stats { grid-template-columns: repeat(3, 1fr); } }
+.gng-stat-num {
+  display: block;
+  font-weight: 800;
+  font-size: clamp(2.3rem, 5vw, 3.4rem);
+  line-height: 1;
+  color: #FF7A1A;
+  margin-bottom: 0.55rem;
+}
+.gng-stat-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.75);
+}
+.gng-stats.light .gng-stat-label { color: #555; }
+</style>

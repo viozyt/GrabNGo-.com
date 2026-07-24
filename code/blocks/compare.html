@@ -1,0 +1,74 @@
+<!-- ============================================================
+  BLOCK: Traditional Vending vs. GrabNGo comparison
+  ------------------------------------------------------------
+  WHERE: Home page, comparison section (replaces the old
+  checkmark/✕ table). Dark section by default.
+  On a LIGHT background: change class="gng-compare" to
+  class="gng-compare light".
+============================================================= -->
+
+<div class="gng-compare">
+  <div class="gng-compare-head">
+    <span>Traditional Vending</span>
+    <span class="gng-compare-vs">vs.</span>
+    <span class="gng-compare-us">GrabNGo Markets</span>
+  </div>
+  <div class="gng-compare-row"><span class="gng-old">Coils jam, products get stuck, customers lose money</span><span class="gng-new">No coils — tap, grab, go, with 99.9% transaction payout</span></div>
+  <div class="gng-compare-row"><span class="gng-old">The same old snacks</span><span class="gng-new">A mix built around your people</span></div>
+  <div class="gng-compare-row"><span class="gng-old">Sits empty or broken until someone complains</span><span class="gng-new">Monitored 24/7, restocked proactively</span></div>
+  <div class="gng-compare-row"><span class="gng-old">Complaints land on your front desk</span><span class="gng-new">We handle complaints, service, refunds — all of it</span></div>
+  <div class="gng-compare-row"><span class="gng-old">Looks like a vending machine</span><span class="gng-new">Looks and feels like a premium amenity</span></div>
+</div>
+
+<style>
+.gng-compare {
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: 'Montserrat', sans-serif;
+}
+.gng-compare-head {
+  display: none;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 1rem;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.6);
+}
+.gng-compare-vs { display: none; }
+.gng-compare-us { color: #FF7A1A; }
+@media (min-width: 700px) { .gng-compare-head { display: grid; } }
+.gng-compare-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem 2.5rem;
+  padding: 1.3rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+@media (min-width: 700px) { .gng-compare-row { grid-template-columns: 1fr 1fr; } }
+.gng-compare-row:last-child { border-bottom: none; }
+.gng-old {
+  color: rgba(255,255,255,0.55);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.gng-new {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.gng-new::before {
+  content: "→ ";
+  color: #FF7A1A;
+  font-weight: 800;
+}
+/* light background variant */
+.gng-compare.light .gng-compare-head { color: rgba(0,0,0,0.5); }
+.gng-compare.light .gng-compare-us { color: #FF7A1A; }
+.gng-compare.light .gng-compare-row { border-color: rgba(0,0,0,0.12); }
+.gng-compare.light .gng-old { color: rgba(0,0,0,0.5); }
+.gng-compare.light .gng-new { color: #161616; }
+</style>

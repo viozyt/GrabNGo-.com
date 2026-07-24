@@ -1,230 +1,64 @@
 /* ============================================================
-   GrabNGo — site-wide styles
+   GrabNGo — site-wide styles (KEEPS THE CURRENT LOOK)
    PASTE INTO: Design → Custom CSS
    ------------------------------------------------------------
-   Palette: "quiet premium" — charcoal + warm off-white base,
-   the logo gradient demoted to accents, restrained gold echoing
-   the black-and-gold machine collateral.
-   NOTE: --gng-grad-a/-b approximate the logo gradient. Sample the
-   exact hex values from the logo file and replace if they differ.
-   Fonts (Fraunces + Inter) are loaded by the Header Code
-   Injection — see code/header-injection.html.
+   Deliberately minimal. It does three things only:
+   1. Montserrat for EVERYTHING (headings, body, buttons, forms)
+   2. Your orange on all native Squarespace buttons, pill-shaped
+      like the existing hero button
+   3. Small polish that doesn't change the design
+   The section blocks in code/blocks/ each carry their own styles
+   and match this look — this file doesn't need to style them.
+   NOTE: #FF7A1A approximates your orange. If your exact brand
+   orange differs, sample it from the logo/button and replace
+   every #FF7A1A in this file (and in code/blocks/*).
    ============================================================ */
 
-:root {
-  --gng-ink: #161616;        /* primary charcoal */
-  --gng-ink-soft: #2b2b2b;
-  --gng-paper: #faf7f2;      /* warm off-white */
-  --gng-muted: #6d685f;      /* secondary text on light */
-  --gng-muted-dark: #b5afa4; /* secondary text on dark */
-  --gng-gold: #c2a15a;       /* restrained gold accent */
-  --gng-grad-a: #ff7a29;     /* logo gradient start (orange) */
-  --gng-grad-b: #ff3d77;     /* logo gradient end (pink) */
-  --gng-grad: linear-gradient(100deg, var(--gng-grad-a), var(--gng-grad-b));
+/* 1 — Montserrat everywhere (font is loaded by the Header Code
+      Injection — see code/header-injection.html) */
+
+body, p, li, a, span, blockquote,
+input, textarea, select, button,
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', -apple-system, Arial, sans-serif !important;
 }
 
-/* ---------- Typography ---------- */
+h1, h2, h3 { font-weight: 700; }
+h4, h5, h6 { font-weight: 600; }
 
-body {
-  font-family: 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
+p, li { line-height: 1.7; }
 
-h1, h2, h3, h4 {
-  font-family: 'Fraunces', Georgia, serif;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-}
-
-p, li {
-  line-height: 1.65;
-}
-
-/* Restrained link treatment: gradient only on hover */
-.sqs-block-content a:not(.gng-btn) {
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
-}
-.sqs-block-content a:not(.gng-btn):hover {
-  color: var(--gng-grad-b);
-}
-
-/* ---------- Buttons (native Squarespace + custom) ---------- */
+/* 2 — Native Squarespace buttons: orange pill, like the hero CTA */
 
 .sqs-block-button-element,
-.gng-btn {
-  display: inline-block;
-  background: var(--gng-grad);
+.sqs-button-element--primary,
+.sqs-button-element--secondary {
+  background: #FF7A1A !important;
   color: #fff !important;
-  border: none;
-  border-radius: 4px;
-  padding: 1em 2.2em;
-  font-family: 'Inter', sans-serif;
-  font-weight: 600;
-  font-size: 0.95rem;
-  letter-spacing: 0.02em;
-  text-decoration: none;
+  border: none !important;
+  border-radius: 999px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 1.1em 2.4em;
   transition: opacity 0.2s ease, transform 0.2s ease;
 }
 .sqs-block-button-element:hover,
-.gng-btn:hover {
-  opacity: 0.92;
+.sqs-button-element--primary:hover,
+.sqs-button-element--secondary:hover {
+  opacity: 0.9;
   transform: translateY(-1px);
 }
 
-/* ---------- Hero (Code Block: .gng-hero, on Home) ---------- */
+/* 3 — Small polish, no design change */
 
-.gng-hero {
-  max-width: 780px;
-  margin: 0 auto;
-  padding: 2rem 0 3rem;
-  text-align: center;
-}
-.gng-display {
-  font-family: 'Fraunces', Georgia, serif;
-  font-weight: 600;
-  font-size: clamp(2.2rem, 6vw, 4.2rem);
-  line-height: 1.08;
-  margin: 0 0 1.2rem;
-  color: var(--gng-paper);
-}
-/* keyword H1 rendered as a quiet kicker under the display line */
-.gng-hero h1 {
-  font-family: 'Inter', sans-serif;
-  font-weight: 500;
-  font-size: clamp(0.95rem, 1.6vw, 1.1rem);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gng-gold);
-  margin: 0 0 1.4rem;
-}
-.gng-sub {
-  font-size: clamp(1rem, 2vw, 1.2rem);
-  color: var(--gng-muted-dark);
-  max-width: 620px;
-  margin: 0 auto 2rem;
-}
-/* If the hero section background is LIGHT instead of dark,
-   uncomment these two rules:
-.gng-display { color: var(--gng-ink); }
-.gng-sub { color: var(--gng-muted); }
-*/
+.sqs-block-image img { border-radius: 8px; }
 
-/* ---------- Stats band (Code Block: .gng-stats, on Home) ---------- */
-
-.gng-stats {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 2.2rem 1.5rem;
-  max-width: 980px;
-  margin: 0 auto;
-  padding: 1rem 0;
-  text-align: center;
-}
-@media (min-width: 700px) {
-  .gng-stats { grid-template-columns: repeat(3, 1fr); }
-}
-.gng-stat-num {
-  display: block;
-  font-family: 'Fraunces', Georgia, serif;
-  font-weight: 600;
-  font-size: clamp(2.4rem, 5vw, 3.6rem);
-  line-height: 1;
-  color: var(--gng-gold);
-  margin-bottom: 0.5rem;
-}
-.gng-stat-label {
-  display: block;
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--gng-muted);
-}
-/* On a dark section background, uncomment:
-.gng-stat-label { color: var(--gng-muted-dark); }
-*/
-
-/* ---------- Comparison (Code Block: .gng-compare, on Home) ---------- */
-
-.gng-compare {
-  max-width: 880px;
-  margin: 0 auto;
-}
-.gng-compare h2 {
-  text-align: center;
-  margin-bottom: 2.5rem;
-}
-.gng-compare-row {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.4rem 2.5rem;
-  padding: 1.4rem 0;
-  border-bottom: 1px solid rgba(120, 112, 100, 0.25);
-}
-@media (min-width: 700px) {
-  .gng-compare-row { grid-template-columns: 1fr 1fr; }
-}
-.gng-compare-row:last-child { border-bottom: none; }
-.gng-old {
-  color: var(--gng-muted);
-  font-size: 0.98rem;
-}
-.gng-old::before {
-  content: "Traditional vending";
-  display: block;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gng-muted);
-  opacity: 0.7;
-  margin-bottom: 0.3rem;
-}
-.gng-new {
-  font-weight: 600;
-  color: var(--gng-ink);
-  font-size: 1.02rem;
-}
-.gng-new::before {
-  content: "GrabNGo";
-  display: block;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  background: var(--gng-grad);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  margin-bottom: 0.3rem;
-}
-/* Show the column labels only once on desktop */
-@media (min-width: 700px) {
-  .gng-compare-row:not(:first-of-type) .gng-old::before,
-  .gng-compare-row:not(:first-of-type) .gng-new::before { display: none; }
-}
-
-/* ---------- Images ---------- */
-
-.sqs-block-image img {
-  border-radius: 6px;
-}
 .sqs-block-image .image-caption p {
   font-size: 0.72rem;
-  color: var(--gng-muted);
+  opacity: 0.7;
 }
-
-/* ---------- Footer ---------- */
-
-footer .sqs-block-content p {
-  font-size: 0.88rem;
-  line-height: 1.8;
-}
-
-/* ---------- Mobile safety ---------- */
 
 @media (max-width: 500px) {
-  .gng-hero { padding: 1rem 0 2rem; }
-  .sqs-block-button-element, .gng-btn { width: 100%; text-align: center; }
+  .sqs-block-button-element { width: 100%; text-align: center; }
 }
